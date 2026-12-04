@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="Ask questions about fictional airline policies and receive cited answers.">
+    <title>Airline Support Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Airline Support home">
+          <span class="brand-mark" aria-hidden="true">✈</span>
+          <span class="brand-copy">
+            <strong>Airline Support</strong>
+            <span>Policy assistant</span>
+          </span>
+        </a>
+        <div class="topbar-actions">
+          <span id="api-status" class="api-status" role="status" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            Checking API
+          </span>
+          <a class="docs-link" href="/docs" target="_blank" rel="noreferrer">API docs</a>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <section class="intro">
+          <p class="eyebrow"><span aria-hidden="true"></span> FICTIONAL AIRLINE · POLICY-BASED ANSWERS</p>
+          <h1>What can we help you<br><span>with today?</span></h1>
+          <p class="intro-copy">
+            Ask about baggage, check-in, refunds, delays, and more.
+            Answers come from airline policy and include their sources.
+          </p>
+        </section>
+
+        <section class="chat-card" aria-label="Airline policy chat">
+          <div class="chat-heading">
+            <div class="assistant-avatar" aria-hidden="true">✦</div>
+            <div>
+              <h2>Policy assistant</h2>
+              <p>Ready to help with your travel questions</p>
+            </div>
+            <details class="key-settings">
+              <summary aria-label="Optional API key settings">API key</summary>
+              <label for="api-key">Enter a key if the server requires one</label>
+              <input id="api-key" type="password" autocomplete="off" placeholder="Optional API key">
+              <span>The key is kept in this tab only.</span>
+            </details>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite" aria-relevant="additions text">
+            <article class="message assistant-message welcome-message">
+              <div class="message-avatar" aria-hidden="true">✦</div>
+              <div class="message-body">
+                <p>Hello! I'm the fictional airline's policy assistant. Ask a question in English and I'll find the relevant policy.</p>
+                <p class="welcome-hint">Try one of these questions:</p>
+                <div class="suggestions" aria-label="Suggested questions">
+                  <button type="button" class="suggestion" data-question="How much cabin baggage can I carry?">Cabin baggage</button>
+                  <button type="button" class="suggestion" data-question="How long does a refund take?">Refund timing</button>
+                  <button type="button" class="suggestion" data-question="How early does the gate shut?">Gate closing</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="question">Your question</label>
+            <textarea
+              id="question"
+              name="question"
+              rows="2"
+              minlength="3"
+              maxlength="500"
+              placeholder="e.g. How many bags can I take?"
+              required
+            ></textarea>
+            <div class="composer-footer">
+              <span id="character-count" class="character-count">0 / 500 characters · English works best</span>
+              <button id="send-button" class="send-button" type="submit">
+                <span>Send question</span>
+                <span aria-hidden="true">↑</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <p class="disclaimer">
+          <span aria-hidden="true">ⓘ</span>
+          Demo policies and the airline are fictional. Confirm important travel details with your airline.
+        </p>
+      </main>
+    </div>
+  </body>
+</html>

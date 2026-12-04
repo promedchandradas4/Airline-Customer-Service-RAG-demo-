@@ -1,0 +1,342 @@
+[
+ {
+  "question": "How heavy can my carry-on be?",
+  "expected": "baggage::cabin-baggage-allowance",
+  "split": "dev"
+ },
+ {
+  "question": "What are the maximum dimensions for hand luggage?",
+  "expected": "baggage::cabin-baggage-allowance",
+  "split": "test"
+ },
+ {
+  "question": "How many kilos can I check in on an international economy ticket?",
+  "expected": "baggage::checked-baggage-allowance",
+  "split": "dev"
+ },
+ {
+  "question": "My suitcase is 4 kg over the limit, what will I pay on a domestic flight?",
+  "expected": "baggage::excess-baggage-fees",
+  "split": "test"
+ },
+ {
+  "question": "Is it cheaper to pay for extra weight online?",
+  "expected": "baggage::excess-baggage-fees",
+  "split": "dev"
+ },
+ {
+  "question": "My bag did not arrive, what should I do?",
+  "expected": "baggage::delayed-or-lost-baggage",
+  "split": "test"
+ },
+ {
+  "question": "How much do you reimburse if my luggage is late?",
+  "expected": "baggage::delayed-or-lost-baggage",
+  "split": "dev"
+ },
+ {
+  "question": "Can I bring my guitar as checked baggage?",
+  "expected": "baggage::sports-equipment-and-fragile-items",
+  "split": "test"
+ },
+ {
+  "question": "Are power banks allowed in the hold?",
+  "expected": "baggage::prohibited-and-restricted-items",
+  "split": "dev"
+ },
+ {
+  "question": "Can I cancel my booking for free after buying it by mistake?",
+  "expected": "refunds::free-cancellation-within-24-hours",
+  "split": "test"
+ },
+ {
+  "question": "How much is the cancellation fee on a flex ticket?",
+  "expected": "refunds::voluntary-cancellation-fees",
+  "split": "dev"
+ },
+ {
+  "question": "My flight was cancelled by you, can I get my money back?",
+  "expected": "refunds::refunds-when-the-airline-cancels",
+  "split": "test"
+ },
+ {
+  "question": "How long until a refund reaches my bKash?",
+  "expected": "refunds::refund-processing-time",
+  "split": "dev"
+ },
+ {
+  "question": "I spelled my name wrong on the ticket",
+  "expected": "refunds::name-correction",
+  "split": "test"
+ },
+ {
+  "question": "When can I check in online?",
+  "expected": "checkin::online-check-in",
+  "split": "dev"
+ },
+ {
+  "question": "What time do the check-in counters close for international flights?",
+  "expected": "checkin::airport-check-in-counters",
+  "split": "test"
+ },
+ {
+  "question": "How early does the gate shut?",
+  "expected": "checkin::boarding-gate-closing-time",
+  "split": "dev"
+ },
+ {
+  "question": "Do I need a visa and passport validity for travel abroad?",
+  "expected": "checkin::required-travel-documents",
+  "split": "test"
+ },
+ {
+  "question": "How much does it cost to pick my seat in advance?",
+  "expected": "checkin::seat-selection",
+  "split": "dev"
+ },
+ {
+  "question": "My flight is delayed 4 hours, do I get food?",
+  "expected": "schedule_changes::flight-delay-assistance",
+  "split": "test"
+ },
+ {
+  "question": "How do I change my travel date and what does it cost?",
+  "expected": "schedule_changes::changing-your-flight-date",
+  "split": "dev"
+ },
+ {
+  "question": "I missed my flight, what are my options?",
+  "expected": "schedule_changes::missed-flight-and-standby",
+  "split": "test"
+ },
+ {
+  "question": "Will you tell me if the departure time changes?",
+  "expected": "schedule_changes::schedule-change-notification",
+  "split": "dev"
+ },
+ {
+  "question": "A storm delayed my plane, are hotels provided?",
+  "expected": "schedule_changes::weather-and-air-traffic-disruption",
+  "split": "test"
+ },
+ {
+  "question": "I use a wheelchair, how do I arrange help?",
+  "expected": "special_assistance::wheelchair-and-mobility-assistance",
+  "split": "dev"
+ },
+ {
+  "question": "Do babies need their own ticket?",
+  "expected": "special_assistance::travelling-with-infants",
+  "split": "test"
+ },
+ {
+  "question": "My 8 year old is flying alone",
+  "expected": "special_assistance::unaccompanied-minors",
+  "split": "dev"
+ },
+ {
+  "question": "I am 30 weeks pregnant, can I fly?",
+  "expected": "special_assistance::pregnant-passengers",
+  "split": "test"
+ },
+ {
+  "question": "Can my dog travel with me?",
+  "expected": "special_assistance::pets-and-service-animals",
+  "split": "dev"
+ },
+ {
+  "question": "We are 12 people travelling together, any discount?",
+  "expected": "special_assistance::group-bookings",
+  "split": "test"
+ },
+ {
+  "question": "How many miles do I get for a business class flight?",
+  "expected": "loyalty::earning-miles",
+  "split": "dev"
+ },
+ {
+  "question": "How many miles do I need for gold status?",
+  "expected": "loyalty::membership-tiers",
+  "split": "test"
+ },
+ {
+  "question": "What does a free domestic award ticket cost in miles?",
+  "expected": "loyalty::redeeming-miles",
+  "split": "dev"
+ },
+ {
+  "question": "When do my points expire?",
+  "expected": "loyalty::miles-expiry",
+  "split": "test"
+ },
+ {
+  "question": "Can I order a vegetarian meal?",
+  "expected": "onboard::meals-and-beverages",
+  "split": "dev"
+ },
+ {
+  "question": "Is internet available during the flight?",
+  "expected": "onboard::wi-fi-and-electronic-devices",
+  "split": "test"
+ },
+ {
+  "question": "How can I bid for business class?",
+  "expected": "onboard::seat-upgrades",
+  "split": "dev"
+ },
+ {
+  "question": "Can I use the lounge with an economy ticket?",
+  "expected": "onboard::lounge-access",
+  "split": "test"
+ },
+ {
+  "question": "Is the helpline open at night?",
+  "expected": "support::customer-support-channels",
+  "split": "dev"
+ },
+ {
+  "question": "How do I file a compensation claim?",
+  "expected": "support::complaints-and-compensation-claims",
+  "split": "test"
+ },
+ {
+  "question": "I was bumped off an overbooked flight, what do I get?",
+  "expected": "support::denied-boarding-due-to-overbooking",
+  "split": "dev"
+ },
+ {
+  "question": "I booked on a travel agency website, who handles my refund?",
+  "expected": "support::booking-changes-made-through-travel-agents",
+  "split": "test"
+ },
+ {
+  "question": "What is the weather in Dubai next week?",
+  "expected": null,
+  "split": "dev"
+ },
+ {
+  "question": "Can you recommend a good restaurant in Cox's Bazar?",
+  "expected": null,
+  "split": "test"
+ },
+ {
+  "question": "How do I reset my email password?",
+  "expected": null,
+  "split": "dev"
+ },
+ {
+  "question": "Who won the cricket match yesterday?",
+  "expected": null,
+  "split": "test"
+ },
+ {
+  "question": "What is the capital of France?",
+  "expected": null,
+  "split": "dev"
+ },
+ {
+  "question": "Tell me a joke",
+  "expected": null,
+  "split": "test"
+ },
+ {
+  "question": "How do I become a pilot?",
+  "expected": null,
+  "split": "dev"
+ },
+ {
+  "question": "What is the price of a ticket from Dhaka to Chattogram tomorrow?",
+  "expected": null,
+  "split": "test"
+ },
+ {
+  "question": "What is the best smartphone to buy this year?",
+  "expected": null,
+  "split": "dev"
+ },
+ {
+  "question": "Can you help me write a cover letter?",
+  "expected": null,
+  "split": "test"
+ },
+ {
+  "question": "What is the largest size of a bag I can take into the cabin?",
+  "expected": "baggage::cabin-baggage-allowance",
+  "split": "fresh"
+ },
+ {
+  "question": "How much will it cost me to bring a bike on the plane?",
+  "expected": "baggage::sports-equipment-and-fragile-items",
+  "split": "fresh"
+ },
+ {
+  "question": "I want my money back because my trip is cancelled by the airline",
+  "expected": "refunds::refunds-when-the-airline-cancels",
+  "split": "fresh"
+ },
+ {
+  "question": "Can I move my flight to next Tuesday?",
+  "expected": "schedule_changes::changing-your-flight-date",
+  "split": "fresh"
+ },
+ {
+  "question": "What documents does my 6 year old need to fly within the country?",
+  "expected": "checkin::required-travel-documents",
+  "split": "fresh"
+ },
+ {
+  "question": "Is it free to take a wheelchair user through the airport?",
+  "expected": "special_assistance::wheelchair-and-mobility-assistance",
+  "split": "fresh"
+ },
+ {
+  "question": "Do you offer halal food on international flights?",
+  "expected": "onboard::meals-and-beverages",
+  "split": "fresh"
+ },
+ {
+  "question": "How long do I have to complain after a bad trip?",
+  "expected": "support::complaints-and-compensation-claims",
+  "split": "fresh"
+ },
+ {
+  "question": "What happens to my miles if I do not fly for three years?",
+  "expected": "loyalty::miles-expiry",
+  "split": "fresh"
+ },
+ {
+  "question": "How many hours before departure does web check-in stop on a domestic route?",
+  "expected": "checkin::online-check-in",
+  "split": "fresh"
+ },
+ {
+  "question": "My luggage was damaged and I want to know who is responsible for fragile things",
+  "expected": "baggage::sports-equipment-and-fragile-items",
+  "split": "fresh"
+ },
+ {
+  "question": "Is there a charge to be accompanied as a teenager travelling alone?",
+  "expected": "special_assistance::unaccompanied-minors",
+  "split": "fresh"
+ },
+ {
+  "question": "What is the exchange rate for dollars to taka today?",
+  "expected": null,
+  "split": "fresh"
+ },
+ {
+  "question": "Can you book me a hotel in Sylhet?",
+  "expected": null,
+  "split": "fresh"
+ },
+ {
+  "question": "Which airline has the newest planes in the world?",
+  "expected": null,
+  "split": "fresh"
+ },
+ {
+  "question": "How tall is Mount Everest?",
+  "expected": null,
+  "split": "fresh"
+ }
+]
